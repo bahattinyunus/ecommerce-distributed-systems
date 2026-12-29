@@ -1,8 +1,5 @@
 # E-Commerce Distributed Systems Project
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Bu proje, distributed systems problemlerini (distributed lock, distributed transaction, distributed observation) incelemek ve çözümler geliştirmek için tasarlanmış kapsamlı bir e-ticaret uygulamasıdır.
 
 ## Proje Amacı
